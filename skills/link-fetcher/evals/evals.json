@@ -1,0 +1,41 @@
+{
+  "skill_name": "link-fetcher",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "请读取这个链接的内容：https://x.com/HiTw93/status/2032091246588518683",
+      "expected_output": "使用 Jina Reader 抓取推文内容，返回 Markdown 格式，包含推文文字、作者信息",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "获取这篇文章的内容 https://mp.weixin.qq.com/s/3X6Hf8IiiTcnLYKMq_dbvg",
+      "expected_output": "使用 agent-browser 或 Jina Reader 抓取微信公众号文章，返回 Markdown 格式内容",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you read https://example.com for me?",
+      "expected_output": "使用 Jina Reader 优先尝试，抓取网页内容并以 Markdown 返回",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "帮我看看这篇 Medium 文章写了什么 https://medium.com/@example/some-article-123",
+      "expected_output": "按 Jina Reader → agent-browser 降级链尝试，返回文章 Markdown 内容",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "读一下这个链接 https://news.ycombinator.com/item?id=12345",
+      "expected_output": "使用通用策略抓取 Hacker News 页面内容，返回 Markdown 格式",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "fetch this article https://github.com/anthropics/claude-code",
+      "expected_output": "使用通用策略抓取 GitHub 页面内容，返回 Markdown 格式的 README 或页面内容",
+      "files": []
+    }
+  ]
+}

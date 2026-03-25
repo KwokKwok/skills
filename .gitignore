@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Config files with sensitive data
+config/*.json
+config/.configured
+*.log
+.DS_Store
+.env
+
+# AI tool directories
+.claude/
+.agents/
