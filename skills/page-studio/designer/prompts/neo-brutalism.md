@@ -120,9 +120,9 @@ Neo-brutalism uses a **single, definitive light mode palette**. All colors are h
 - **Color blocking:** Sections alternate between cream, secondary, muted, and black to create visual rhythm.
 
 ### Typography
-*   **Family**: `Space Grotesk` (Google Font: `font-family: 'Space Grotesk', sans-serif`)
+*   **Family**: `Space Grotesk` (Google Font: `font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`)
     *   A geometric sans-serif with quirky personality. Modern but not clinical. Bold enough to carry heavy weights.
-    *   Load via Google Fonts: `https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&display=block`
+    *   Load via Google Fonts: `https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700;900&display=swap`
 
 *   **Weights**: **Only heavy weights allowed.**
     *   **Black (900)**: For all headings (h1, h2, h3). `font-black`

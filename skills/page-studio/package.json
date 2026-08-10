@@ -1,0 +1,20 @@
+{
+  "name": "page-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "create-task": "node ./scripts/create-task.mjs",
+    "publish": "node ./scripts/publish-to-cos.mjs",
+    "query-task": "node ./scripts/query-task.mjs",
+    "delete-task": "node ./scripts/delete-task.mjs",
+    "regenerate-task": "node ./scripts/regenerate-task.mjs",
+    "upload-file": "node ./scripts/upload-file.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.908.0",
+    "mime-types": "^2.1.35"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

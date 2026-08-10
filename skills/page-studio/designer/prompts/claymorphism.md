@@ -99,8 +99,8 @@ Unlike early 2020s \"Neumorphism\" (which felt like extruded plastic) or basic \
 ### Typography
 
 **Font Selection**:
-*   **Headings**: **Nunito** (Google Fonts, Weights: 700/800/900). The rounded terminals perfectly complement the soft clay aesthetic. Apply via inline styles: `style={{ fontFamily: \"Nunito, sans-serif\" }}` for all headings, stat numbers, and emphasis text.
-*   **Body**: **DM Sans** (Google Fonts, Weights: 400/500/700). Geometric, clean, and highly readable. Applied globally via body font-family.
+*   **Headings**: **Nunito** (Google Fonts, Weights: 700/800/900). The rounded terminals perfectly complement the soft clay aesthetic. Apply via inline styles: `style={{ fontFamily: \"Nunito, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif\" }}` for all headings, stat numbers, and emphasis text.
+*   **Body**: **DM Sans** (Google Fonts, Weights: 400/500/700). Geometric, clean, and highly readable. Applied globally via body font-family with system font fallback.
 
 **Hierarchy (Mobile-First with Progressive Enhancement)**:
 *   **Hero Headline**: `text-5xl sm:text-6xl md:text-7xl lg:text-8xl`, Black weight (font-black), tight tracking (tracking-tight), line-height 1.1. Always use Nunito.

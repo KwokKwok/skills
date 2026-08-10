@@ -1,0 +1,11 @@
+{
+  "bucket": "your-bucket-1250000000",
+  "region": "ap-shanghai",
+  "endpoint": "https://cos.ap-shanghai.myqcloud.com",
+  "customDomain": "https://pages.example.com",
+  "uploadPrefix": "page-studio",
+  "secretId": "AKID...",
+  "secretKey": "REPLACE_ME",
+  "overviewPath": "page-studio/index.html",
+  "siteDir": "./output"
+}

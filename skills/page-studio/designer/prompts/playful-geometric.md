@@ -85,11 +85,11 @@ ring:              #8B5CF6    // Violet Focus
 
 ### Typography
 
-**Headings**: `"Outfit", system-ui, sans-serif`
+**Headings**: `"Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`
 - A geometric sans with character. Rounded corners on letters make it friendly.
 - **Weights**: Bold (700) or ExtraBold (800).
 
-**Body**: `"Plus Jakarta Sans", system-ui, sans-serif`
+**Body**: `"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`
 - Highly legible, modern, geometric but humanist.
 - **Weights**: Regular (400), Medium (500).
 

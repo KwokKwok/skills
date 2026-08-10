@@ -175,7 +175,7 @@ Textures differentiate this style from flat competitors. Apply strategically:
 
 -   **Noise Overlay (Background)**: SVG-based fractal noise at 20-30% opacity with `mix-blend-overlay`. Simulates the micro-texture of matte plastic. Applied to entire page background via StyleWrapper.
 
--   **Carbon Fiber Pattern**: External texture URL (`transparenttextures.com/patterns/carbon-fibre.png`) at 10-20% opacity on tech-heavy sections (device bezels, dark panels). Use `mix-blend-overlay` or `mix-blend-multiply`.
+-   **Carbon Fiber Pattern**: External texture URL (`transparenttextures.com/patterns/carbon-fibre.png`) at 10-20% opacity on tech-heavy sections (device bezels, dark panels). Use `mix-blend-overlay` or `mix-blend-multiply`. **Fallback**: If the external URL is unreachable, use a CSS repeating gradient to simulate a similar pattern.
 
 -   **Scanlines (CRT Screens)**: Linear gradients simulating old monitor scanlines:
   ```css

@@ -95,13 +95,13 @@ Authoritative, intellectual, urgent, timeless. It feels like holding a fresh mor
 - **Serif (Headlines & Display):** `'Playfair Display', 'Times New Roman', serif`
   High-contrast, elegant, authoritative. Used for all major headings.
 
-- **Serif (Body):** `'Lora', Georgia, serif`
+- **Serif (Body):** `'Lora', "Songti SC", "SimSun", Georgia, serif`
   Highly legible serif for long-form reading text and paragraphs.
 
-- **Sans-Serif (UI):** `'Inter', 'Helvetica Neue', sans-serif`
+- **Sans-Serif (UI):** `'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`
   Clean, modern sans for labels, buttons, navigation, and metadata.
 
-- **Monospace (Data):** `'JetBrains Mono', 'Courier New', monospace`
+- **Monospace (Data):** `'JetBrains Mono', "SF Mono", "Fira Code", Menlo, Consolas, "Courier New", monospace`
   For stats, dates, edition numbers, and technical information.
 
 **Scale Strategy:**
@@ -483,15 +483,15 @@ Even on mobile, preserve:
 ### Font Import
 Use `@import` in inline `<style>` tag:
 ```css
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=block');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
 ```
 
-Define font classes:
+Define font classes (always include system font fallbacks):
 ```css
-.font-serif { font-family: 'Playfair Display', serif; }
-.font-body { font-family: 'Lora', serif; }
-.font-sans { font-family: 'Inter', sans-serif; }
-.font-mono { font-family: 'JetBrains Mono', monospace; }
+.font-serif { font-family: 'Playfair Display', "Songti SC", "SimSun", Georgia, "Times New Roman", serif; }
+.font-body { font-family: 'Lora', "Songti SC", "SimSun", Georgia, serif; }
+.font-sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.font-mono { font-family: 'JetBrains Mono', "SF Mono", "Fira Code", Menlo, Consolas, "Courier New", monospace; }
 ```
 
 ### Tailwind Utilities

@@ -72,7 +72,7 @@ The palette is strictly limited to the Bauhaus primaries, plus stark black and w
 
 ### Typography
 -   **Font Family**: **'Outfit'** (geometric sans-serif from Google Fonts). This typeface's circular letterforms and clean geometry perfectly embody Bauhaus principles.
--   **Font Import**: `Outfit:wght@400;500;700;900`
+-   **Font Import**: `Outfit:wght@400;500;700;900` (use `display=swap`; fallback: `-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`)
 -   **Scaling**: Extreme contrast between display and body text
     -   Display: text-4xl (mobile) → text-6xl (tablet) → text-8xl (desktop)
     -   Subheadings: text-2xl → text-3xl → text-4xl

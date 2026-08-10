@@ -120,7 +120,7 @@ A subtle 64px grid pattern at `opacity: 0.02` adds technical precision.
 
 ### Typography System
 
-**Font Stack:** `"Inter", "Geist Sans", system-ui, sans-serif`
+**Font Stack:** `"Inter", "Geist Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`
 
 **Type Scale & Weights:**
 

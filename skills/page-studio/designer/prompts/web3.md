@@ -151,6 +151,7 @@ Backgrounds breathe with subtle, non-distracting patterns that reinforce the blo
 *   **External Texture Overlays**:
     *   Example: `bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5`
     *   Very subtle, barely visible patterns for visual interest
+    *   **Fallback**: If the external texture URL is unreachable, use a CSS gradient pattern or SVG data URI as alternative
 
 *   **Radial Gradient Blurs**: Massive, soft color blobs for ambient lighting
     *   Position absolutely, use low opacity (5-10%), apply blur-[120px] or blur-[150px]
@@ -364,7 +365,7 @@ The design must maintain its bold personality across all screen sizes while adap
 
 # Implementation Notes
 
-*   **Font Loading**: Use `fontImport()` helper to load Google Fonts
+*   **Font Loading**: Use `fontImport()` helper to load Google Fonts (use `display=swap` and always include system font fallbacks: `-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`)
 *   **Custom Classes**: Define `.font-heading`, `.font-body`, `.font-mono` in style block
 *   **Grid Pattern**: Define `.bg-grid-pattern` with CSS-in-JS in style block
 *   **Glass Morphism**: Define `.holographic-gradient` helper class

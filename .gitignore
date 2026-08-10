@@ -7,7 +7,10 @@ config/.configured
 *.log
 .DS_Store
 .env
+skills/page-studio/config/publish.config.json
+skills/page-studio/output/
 
 # AI tool directories
 .claude/
 .agents/
+tmp/

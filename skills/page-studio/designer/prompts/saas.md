@@ -496,10 +496,11 @@ All components (Button, Card, Input) are built locally using `cva` and `tailwind
 The StyleWrapper component injects all design tokens as CSS custom properties, allowing for consistent theming across all components.
 
 **Font Loading:**
-Fonts are loaded via Google Fonts:
+Fonts are loaded via Google Fonts (use `display=swap` and always include system font fallbacks):
 - Inter: weights 400, 500, 600, 700
 - Calistoga: default weight
 - JetBrains Mono: weights 400, 500
+- Fallback stack: `-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`
 
 **Animation Library:**
 Framer Motion is used for all entrance animations and continuous motion. Viewport options are set to `{ once: true, amount: 0.15, margin: "-60px" }` for optimal performance and timing.

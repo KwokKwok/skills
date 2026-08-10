@@ -362,7 +362,7 @@ These mistakes will break the luxury aesthetic:
 
 **Tech Stack:**
 - Tailwind CSS v4 for all styling with custom color values
-- Google Fonts for "Playfair Display" and "Inter"
+- Google Fonts for "Playfair Display" and "Inter" (with `display=swap` and system font fallback)
 - Lucide React for icons (if needed, use sparingly with thin stroke-width)
 - Custom CSS for noise texture (SVG data URI) and vertical writing mode
 

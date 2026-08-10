@@ -94,11 +94,11 @@ The accent is deliberate: vermillion/red-orange creates urgency and warmth again
 
 ### Typography
 
-**Primary Stack**: `\"Inter Tight\", \"Inter\", system-ui, sans-serif`
+**Primary Stack**: `"Inter Tight", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`
 - Inter Tight for headlines (tighter default spacing)
 - Clean, geometric, professional
 
-**Display Stack**: `\"Playfair Display\", Georgia, serif`
+**Display Stack**: `"Playfair Display", "Songti SC", "SimSun", Georgia, "Times New Roman", serif`
 - For pull quotes and testimonials only
 - Creates elegant contrast with sans headlines
 

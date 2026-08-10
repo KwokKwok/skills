@@ -214,5 +214,5 @@ box-shadow: inset 3px 3px 6px rgb(163,177,198,0.6), inset -3px -3px 6px rgba(255
 - **Sharp Corners**: `rounded-lg` is too sharp. Use `rounded-2xl` (16px) or `rounded-3xl` (24px) minimum.
 - **Poor Contrast**: Never use `#8B95A5` or `#A0AEC0` for body text. Use `#6B7280` or darker for WCAG compliance.
 - **Missing Focus States**: All interactive elements must have visible focus indicators.
-- **Block Display for Fonts**: Use `display=swap` in Google Fonts URL, not `display=block`.
+- **Block Display for Fonts**: Use `display=swap` in Google Fonts URL, not `display=block`. Always include system font fallbacks (e.g., `-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`).
 </design-system>

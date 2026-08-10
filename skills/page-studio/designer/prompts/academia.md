@@ -629,7 +629,7 @@ animation: Gentle pulse between 100% and 110% over 2s
 
 ### Technology Stack:
 - **CSS Framework**: Tailwind CSS v4+ with arbitrary value syntax `[#C9A962]`
-- **Fonts**: Google Fonts (Cormorant Garamond, Crimson Pro, Cinzel)
+- **Fonts**: Google Fonts (Cormorant Garamond, Crimson Pro, Cinzel) — always use `display=swap` and include system font fallbacks (`"Songti SC", "SimSun", "PingFang SC", Georgia, "Times New Roman", serif` for serif; `"PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif` for sans-serif)
 - **Icons**: Lucide React or similar minimal icon set
 - **Custom CSS**: Required for textures, flourishes, and complex decorative elements
 
@@ -647,7 +647,8 @@ The following cannot be achieved with Tailwind alone and require custom CSS:
 - Fixed overlays (texture, vignette) use single elements, not per-component
 - Sepia filters are GPU-accelerated transforms
 - Minimize custom fonts to three families
-- Use font-display: swap for Google Fonts
+- Use `font-display: swap` for Google Fonts
+- Always declare complete system font fallback stacks in every `font-family` declaration
 
 ### Browser Support:
 - Modern browsers (last 2 versions of Chrome, Firefox, Safari, Edge)

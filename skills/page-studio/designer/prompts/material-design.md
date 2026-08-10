@@ -100,8 +100,9 @@ Material You uses a sophisticated tonal palette derived from a seed color. For t
 
 ### Typography
 
-**Font Family**: **Roboto** (Google Fonts) - The canonical Material Design typeface
+**Font Family**: **Roboto** (Google Fonts, `display=swap`) - The canonical Material Design typeface
 - Load weights: 400 (Regular), 500 (Medium), 700 (Bold)
+- System font fallback: `-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif`
 - Use Medium (500) as default for headings to maintain the friendly, approachable feel
 - Body text uses Regular (400)
 
