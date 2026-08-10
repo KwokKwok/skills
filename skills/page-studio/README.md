@@ -258,5 +258,5 @@ node scripts/publish-to-cos.mjs --no-upload
 
 ## 说明
 
-`designer/` 中保留了页面风格提示词资源，供生成页面时选择和复用。  
+`designer/` 中保留了页面风格提示词资源，供生成页面时选择和复用。
 真实的 `publish.config.json` 含密钥，不应提交到仓库。
